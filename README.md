@@ -30,8 +30,8 @@ Installed into **this repo's** `./skills/` folder so they travel with the projec
 
 ```bash
 sudo apt-get update && sudo apt-get install -y git
-git clone <YOUR_GITHUB_REPO_URL>
-cd pi-openclaw-pi-setup
+git clone https://github.com/everythingeverywhere/raspberry-pi-install.git
+cd raspberry-pi-install
 ./install.sh
 ```
 
